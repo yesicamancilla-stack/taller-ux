@@ -1,1 +1,16 @@
-# taller-ux
+# Taller UX
+
+Formulario de inscripción rediseñado aplicando principios de UX/UI.
+
+Página publicada: https://yesicamancilla-stack.github.io/taller-ux/
+
+## Cambios aplicados
+
+| Principio | Cambio |
+|-----------|--------|
+| Visibilidad del estado | Mensajes de envío, error y éxito |
+| Prevención de errores | Campos obligatorios y validación del correo |
+| Control y libertad | Confirmación antes de limpiar el formulario |
+| Ley de Fitts | Botón principal grande y separado de Limpiar |
+| Ley de Hick | Talleres agrupados por categoría |
+| Accesibilidad | Labels, texto alternativo, contraste y foco visible |
